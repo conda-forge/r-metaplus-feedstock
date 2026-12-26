@@ -3,7 +3,7 @@
 
 package:
   name: r-metaplus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6b5b74f325c7dcd8510ed5b5777a92b7dcbedd20bf9d610a1a97407067043617
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
